@@ -1,0 +1,75 @@
+{
+    "category": [
+        "Upperwear",
+        "Lowerwear",
+        "Bottomwear",
+        "Shoes"
+    ],
+    "subcategory": [
+        "T-shirt",
+        "Polo shirt",
+        "Button-down shirt",
+        "Dress shirt",
+        "Flannel shirt",
+        "Sweater",
+        "Cardigan",
+        "Hoodie",
+        "Sweatshirt",
+        "Jacket",
+        "Coat",
+        "Blazer",
+        "Jeans",
+        "Chinos",
+        "Trousers",
+        "Dress pants",
+        "Sweatpants",
+        "Joggers",
+        "Shorts",
+        "Skirt",
+        "Dress",
+        "Suit",
+        "Sneakers",
+        "Boots",
+        "Dress shoes",
+        "Loafers",
+        "Sandals",
+        "Heels",
+        "Flats"
+    ],
+    "color": [
+        "Black",
+        "White",
+        "Gray",
+        "Navy Blue",
+        "Blue",
+        "Light Blue",
+        "Red",
+        "Maroon",
+        "Green",
+        "Olive",
+        "Yellow",
+        "Orange",
+        "Purple",
+        "Pink",
+        "Brown",
+        "Beige",
+        "Tan",
+        "Khaki"
+    ],
+    "occasion": [
+        "Formal",
+        "Casual",
+        "Semi-Formal",
+        "Active",
+        "Loungewear"
+    ],
+    "gender": [
+        "Male",
+        "Female",
+        "Unisex"
+    ],
+    "culture": [
+        "Western",
+        "Desi"
+    ]
+}
